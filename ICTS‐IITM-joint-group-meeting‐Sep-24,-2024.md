@@ -1,6 +1,3 @@
-# Sep 24, 2024
-
-
 * Group meeting page: https://github.com/cmishra1/IITM_GWTheory/wiki/Group-update-meeting-%E2%80%90-2024
 * Mattermost link: https://chat.ligo.org/ (Protected link, only accessible to LIGO members)
 
@@ -56,53 +53,4 @@
 ## Action Items for this week:
 
 
-***
 
-
-# Oct 24, 2024
-
-
-* Group meeting page: https://github.com/cmishra1/IITM_GWTheory/wiki/Group-update-meeting-%E2%80%90-2024
-* Mattermost link: https://chat.ligo.org/ (Protected link, only accessible to LIGO members)
-
-***
-## Standing Announcements
-
-### Conferences/Workshops
-
-* GR24–Amaldi16 Meeting, Glasgow, July 14th – 18th July 2025.[Link](https://iop.eventsair.com/gr24-amaldi16/). Deadline 29 June 2025. 
-
-
-
-
-
-### Opportunities
-* SONATINA Grant [Details](https://www.ncn.gov.pl/en/finansowanie-nauki/konkursy/typy/11). Deadline: March 15, 2025.
-* Niels Bohr - Villum Gravitational Physics postdoctoral fellowships [Details](https://academicjobsonline.org/ajo/jobs/28096). Deadline: November 15th, 2024.
-* Postdoctoral Research Associate - Gravitational Wave Astrophysics, Princeton University Department of Physics. [Details](https://inspirehep.net/jobs/2828700). Deadline: Dec 1, 2024.
-* Postdoc: Nuclear Astrophysics and Dense Matter with Gravitational Wave and Multi-messenger Datasets, University of Amsterdam. [Details](https://www.academictransfer.com/en/345486/postdoc-nuclear-astrophysics-and-dense-matter-with-gravitational-wave-and-multi-messenger-datasets/). Deadline: 20 Nov 2024.
-* Postdoctoral Researcher - Gravitational-Wave Astronomy and Astrophysics, Syracuse, NY. [Details](https://www.sujobopps.com/postings/106686). Deadline 30 Nov, 2024.
-
-  
-
-
-## New Announcements
-* LVK September 2024, 23-26 Sept 2024. IFAE, Barcelona Spain. Registration open. [Details](https://lvkmeeting2024.ifae.es/#registration) Last date for early bird registration is: 21st August. 
-* **[For LSC members only]** Please fill the LSC demographic survey if you haven't yet. The link is shared on email by David Shoemaker and forwarded by Bala.
-
-
-## Action Items from last meeting:
-
-
-
-## Agenda
-* Rimo: [plots](https://www.overleaf.com/project/65705caf29dd912846095ff0)
-
-
-## Minutes (Minute taker: Kaushik):
-
-
-## Action Items for this week:
-
-
-***
