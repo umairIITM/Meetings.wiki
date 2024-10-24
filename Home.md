@@ -1,4 +1,3 @@
-Welcome to the Meetings wiki!
+ICTS-IITM Joint meetings 2024 onwards
 
-
-we meet
+Links of the right
