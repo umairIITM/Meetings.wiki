@@ -1,1 +1,1 @@
-* [Dec 13, 2024]()
+* [Dec 13, 2024](https://github.com/umairIITM/Meetings/wiki/Dec-13,-2024)
